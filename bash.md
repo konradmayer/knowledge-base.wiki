@@ -22,3 +22,4 @@ ctrl+z
 bg
 disown -h
 ```
+If you want to "background" already running tasks, then Ctrl+Z then run bg to put your most recent suspended task to background, allowing it to continue running. disown will keep the process running after you log out. The -h flag prevents hangup.
