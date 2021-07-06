@@ -1,5 +1,6 @@
 # network
 ### List mountpoints
+with type in human readable
 
 ```
 df  -aTh
