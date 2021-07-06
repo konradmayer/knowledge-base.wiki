@@ -1,10 +1,11 @@
-# List mountpoints
+# network
+### List mountpoints
 
 ```
 df  -aTh
 ```
-
-# How to keep processes running after ending ssh session?
+# ssh
+### How to keep processes running after ending ssh session?
 From https://askubuntu.com/a/222855
 
 Option 1 - If know ahead:
