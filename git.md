@@ -32,3 +32,10 @@ get stash back again:
 git stash list 
 git stash pop stash@{2}
 ```
+
+### delete commit back to a certian commit
+https://stackoverflow.com/a/1338744:
+`git reset --hard` WILL DELETE YOUR WORKING DIRECTORY CHANGES. Be sure to stash any local changes you want to keep before running this command
+```
+git reset --hard <sha1-commit-id>
+```
