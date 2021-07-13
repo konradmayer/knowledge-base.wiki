@@ -1,0 +1,34 @@
+### get file from different branch
+
+```
+git switch branch-to
+git restore --source branch-from -- file.txt
+```
+### compare file on different branches
+
+```
+git diff mybranch master -- myfile.cs
+```
+
+### cherry-pick specific commit
+
+```
+git cherry-pick <commit>
+```
+be aware of the consequences: https://stackoverflow.com/a/881014
+
+### stashing
+
+```
+git stash
+```
+
+add context info:
+```
+git stash save "context info text here"
+```
+get stash back again:
+```
+git stash list 
+git stash pop stash@{2}
+```
