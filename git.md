@@ -29,6 +29,10 @@ git stash save "context info text here"
 ```
 get stash back again:
 ```
+git stash pop
+```
+or a specific stash
+```
 git stash list 
 git stash pop stash@{2}
 ```
@@ -38,4 +42,10 @@ https://stackoverflow.com/a/1338744:
 `git reset --hard` WILL DELETE YOUR WORKING DIRECTORY CHANGES. Be sure to stash any local changes you want to keep before running this command
 ```
 git reset --hard <sha1-commit-id>
+```
+
+### set new remote url
+```
+git remote -v
+git remote set-url origin https://github.com/USERNAME/REPOSITORY.git
 ```
