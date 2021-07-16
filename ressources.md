@@ -1,6 +1,3 @@
-# knowledge base
-
-
 ## python / conda / pip
 Python Data Science Handbook (Van der Plas): [https://jakevdp.github.io/PythonDataScienceHandbook/]()
 
