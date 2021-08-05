@@ -15,3 +15,4 @@ Display the jump list for the current window with:
 ```
 :jumps
 ```
+great in combination with `gf` (go to file) and `gd` (go to definition)
