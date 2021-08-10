@@ -13,7 +13,8 @@ General:\
 [https://r4ds.had.co.nz/]()
 
 Geoscience:\
-[https://geocompr.robinlovelace.net/]()
+[https://geocompr.robinlovelace.net/]()\
+https://keen-swartz-3146c4.netlify.app/
 
 R Markdown:\
 [https://bookdown.org/yihui/rmarkdown-cookbook/]()
