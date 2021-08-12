@@ -15,7 +15,14 @@ General:\
 Geoscience:\
 [https://geocompr.robinlovelace.net/]()\
 https://keen-swartz-3146c4.netlify.app/ \
-http://132.72.155.230:3838/r/
+http://132.72.155.230:3838/r/ \
+https://edzer.github.io/UseR2016/ \
+https://www.spatial-analysis-r.org/ \
+https://gdsl-ul.github.io/san/ \
+https://andrewmaclachlan.github.io/CASA0005repo \
+https://zia207.github.io/geospatial-r-github.io/ \
+https://www.rspatial.org/ \
+https://pmarchand1.github.io/atelier_rgeo/rgeo_workshop.html
 
 R Markdown:\
 [https://bookdown.org/yihui/rmarkdown-cookbook/]()
@@ -35,5 +42,7 @@ R packages:\
 
 ## VS code
 
+## dataviz
+https://www.biostat.wisc.edu/~kbroman/presentations/graphs2017.pdf
 
 ## misc
