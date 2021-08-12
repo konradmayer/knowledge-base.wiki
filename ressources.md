@@ -22,7 +22,8 @@ https://gdsl-ul.github.io/san/ \
 https://andrewmaclachlan.github.io/CASA0005repo \
 https://zia207.github.io/geospatial-r-github.io/ \
 https://www.rspatial.org/ \
-https://pmarchand1.github.io/atelier_rgeo/rgeo_workshop.html
+https://pmarchand1.github.io/atelier_rgeo/rgeo_workshop.html \
+https://tmieno2.github.io/
 
 R Markdown:\
 [https://bookdown.org/yihui/rmarkdown-cookbook/]()
