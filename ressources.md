@@ -14,7 +14,7 @@ General:\
 
 Geoscience:\
 [https://geocompr.robinlovelace.net/]()\
-https://keen-swartz-3146c4.netlify.app/
+https://keen-swartz-3146c4.netlify.app/\
 http://132.72.155.230:3838/r/
 
 R Markdown:\
