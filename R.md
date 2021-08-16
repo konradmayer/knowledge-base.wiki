@@ -25,5 +25,5 @@ These can be used e.g. in plot labels:
 |e accent aigu    |é      |u00e9                               |
 |e accent grave   |è      |u00e8                               |
 
-## precompute vignettes
+## precompile vignettes
 https://ropensci.org/blog/2019/12/08/precompute-vignettes/
