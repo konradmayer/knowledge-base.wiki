@@ -31,4 +31,6 @@ These can be used e.g. in plot labels (must be escaped - i.e. `\u00e4`):
 https://ropensci.org/blog/2019/12/08/precompute-vignettes/
 
 ## find non ASCII characters in package code
+```
 lapply(list.files("R", include.dirs=FALSE, full.names=TRUE, no..=TRUE), tools::showNonASCIIfile)
+```
