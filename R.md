@@ -24,3 +24,6 @@ These can be used e.g. in plot labels:
 |subscript number |₂      |u208_ (replace with desired number) |
 |e accent aigu    |é      |u00e9                               |
 |e accent grave   |è      |u00e8                               |
+
+## precompute vignettes
+https://ropensci.org/blog/2019/12/08/precompute-vignettes/
