@@ -6,3 +6,21 @@ from R 4.0.0 Windows paths can be supplied as raw string constants:
 r"(E:\RStuff\test.r)"
 # [1] "E:\\RStuff\\test.r"
 ```
+
+## unicode characters
+from https://www.casualinferences.com/posts/adding-special-characters-ggplot-labels/
+
+These can be used e.g. in plot labels:
+
+|character        |output |unicode                             |
+|:----------------|:------|:-----------------------------------|
+|degree           |°      |u00b0                               |
+|alpha            |α      |u03b1                               |
+|beta             |β      |u03b2                               |
+|mu               |µ      |u00b2                               |
+|omega            |Ω      |u03a9                               |
+|squared          |²      |u00b3                               |
+|cubed            |³      |u00b5                               |
+|subscript number |₂      |u208_ (replace with desired number) |
+|e accent aigu    |é      |u00e9                               |
+|e accent grave   |è      |u00e8                               |
