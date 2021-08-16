@@ -8,9 +8,9 @@ r"(E:\RStuff\test.r)"
 ```
 
 ## unicode characters
-from https://www.casualinferences.com/posts/adding-special-characters-ggplot-labels/
+extended, but based on https://www.casualinferences.com/posts/adding-special-characters-ggplot-labels/
 
-These can be used e.g. in plot labels:
+These can be used e.g. in plot labels (must be escaped - i.e. `\u00e4`):
 
 |character        |output |unicode                             |
 |:----------------|:------|:-----------------------------------|
@@ -24,6 +24,8 @@ These can be used e.g. in plot labels:
 |subscript number |₂      |u208_ (replace with desired number) |
 |e accent aigu    |é      |u00e9                               |
 |e accent grave   |è      |u00e8                               |
+|                 |ü      |u00fc                               |
+|                 |ä      |u00e4                               |
 
 ## precompile vignettes
 https://ropensci.org/blog/2019/12/08/precompute-vignettes/
