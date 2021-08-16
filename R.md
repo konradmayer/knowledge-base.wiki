@@ -27,3 +27,6 @@ These can be used e.g. in plot labels:
 
 ## precompile vignettes
 https://ropensci.org/blog/2019/12/08/precompute-vignettes/
+
+## find non ASCII characters in package code
+lapply(list.files("R", include.dirs=FALSE, full.names=TRUE, no..=TRUE), tools::showNonASCIIfile)
