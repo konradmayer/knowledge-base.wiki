@@ -43,6 +43,9 @@ R packages:\
 
 ## VS code
 
+## vim
+https://www.barbarianmeetscoding.com/boost-your-coding-fu-with-vscode-and-vim/
+
 ## dataviz
 https://www.biostat.wisc.edu/~kbroman/presentations/graphs2017.pdf
 
