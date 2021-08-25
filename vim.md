@@ -16,3 +16,9 @@ Display the jump list for the current window with:
 :jumps
 ```
 great in combination with `gf` (go to file) and `gd` (go to definition)
+
+## paste at multiple positions
+
+https://vim.fandom.com/wiki/Repeat_last_change
+
+Type yiw to copy the current word. Move the cursor to a new location, then type ciw<C-R>0<Esc> to change the word, replacing it with the copied text. After moving the cursor to a new location, press . to repeat the operation (the current word will be replaced with the word that was originally copied
