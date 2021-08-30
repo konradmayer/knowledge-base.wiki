@@ -25,3 +25,8 @@ Type `yiw` to copy the current word. Move the cursor to a new location, then typ
 
 from https://unix.stackexchange.com/a/332145:
 instead of `ciw` this can also be applied to next search with `cgn` instead.
+
+# VSCODE specific vim
+
+## use search in explorer
+https://www.stephenlewis.me/notes/search-vscode-explorer/
