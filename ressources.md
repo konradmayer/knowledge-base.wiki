@@ -24,6 +24,7 @@ https://zia207.github.io/geospatial-r-github.io/ \
 https://www.rspatial.org/ \
 https://pmarchand1.github.io/atelier_rgeo/rgeo_workshop.html \
 https://tmieno2.github.io/
+http://spatial-analyst.net/book/system/files/Hengl_2009_GEOSTATe2c1w.pdf
 
 R Markdown:\
 [https://bookdown.org/yihui/rmarkdown-cookbook/]()
