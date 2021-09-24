@@ -49,3 +49,8 @@ git reset --hard <sha1-commit-id>
 git remote -v
 git remote set-url origin https://github.com/USERNAME/REPOSITORY.git
 ```
+
+### inspect old code in a separate branch
+```
+git checkout -b branchname somehash
+```
