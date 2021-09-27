@@ -8,6 +8,16 @@ https://rachelcarmena.github.io/2018/12/12/how-to-teach-git.html \
 
 # Config
 
+```
+git config --global user.name "Konrad Mayer"
+git config --global user.email konrad.mayer@zamg.ac.at
+git config --global core.editor "code --wait"
+git config --global merge.tool vscode
+git config --global mergetool.vscode.cmd 'code --wait $MERGED'
+git config --global diff.tool vscode
+git config --global difftool.vscode.cmd 'code --wait --diff $LOCAL $REMOTE'
+```
+
 # Aliases
 
 ### better git log
