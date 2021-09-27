@@ -27,6 +27,12 @@ https://coderwall.com/p/euwpig/a-better-git-log
 git config --global alias.lg "log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
 ```
 
+### search commit
+https://opensource.com/article/20/11/git-aliases
+```
+git config --global alias.se '!git rev-list --all | xargs git grep -F'
+```
+
 # Commands
 
 ### get file from different branch
