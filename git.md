@@ -1,6 +1,9 @@
 # Ressources
 
-
+https://progit.org/
+https://rogerdudler.github.io/git-guide/
+http://think-like-a-git.net
+https://dev.to/unseenwizzard/learn-git-concepts-not-commands-4gjc
 
 # Commands
 
