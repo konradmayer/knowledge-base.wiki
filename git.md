@@ -1,3 +1,9 @@
+# Ressources
+
+
+
+# Commands
+
 ### get file from different branch
 
 ```
@@ -53,4 +59,9 @@ git remote set-url origin https://github.com/USERNAME/REPOSITORY.git
 ### inspect old code in a separate branch
 ```
 git checkout -b branchname somehash
+```
+
+### abort a merge
+```
+git reset --hard
 ```
