@@ -3,8 +3,8 @@
 https://git-scm.com/book/en/v2 \
 https://rogerdudler.github.io/git-guide/ \
 http://think-like-a-git.net \
-https://github.com/UnseenWizzard/git_training
-https://rachelcarmena.github.io/2018/12/12/how-to-teach-git.html
+https://github.com/UnseenWizzard/git_training \
+https://rachelcarmena.github.io/2018/12/12/how-to-teach-git.html \
 
 # Commands
 
