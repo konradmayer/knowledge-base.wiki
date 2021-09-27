@@ -6,6 +6,16 @@ http://think-like-a-git.net \
 https://github.com/UnseenWizzard/git_training \
 https://rachelcarmena.github.io/2018/12/12/how-to-teach-git.html \
 
+# Config
+
+# Aliases
+
+### better git log
+
+```
+git config --global alias.lg "log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
+```
+
 # Commands
 
 ### get file from different branch
