@@ -67,5 +67,5 @@ git checkout -b branchname somehash
 
 ### abort a merge
 ```
-git reset --hard
+git merge --abort
 ```
