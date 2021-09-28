@@ -7,6 +7,9 @@ https://github.com/UnseenWizzard/git_training \
 https://rachelcarmena.github.io/2018/12/12/how-to-teach-git.html \
 https://docs.gitlab.com/ee/topics/git/useful_git_commands.html \
 https://github.com/rstudio-conf-2020/what-they-forgot/blob/master/materials/git-and-github-daily-workflows.pdf \
+https://rstudio-conf-2020.github.io/what-they-forgot/materials/git-and-github-early-usage.pdf\ 
+https://peerj.com/preprints/3159/ \
+
 
 # Config
 
