@@ -29,11 +29,11 @@ git config --global alias.lg "log --color --graph --pretty=format:'%Cred%h%Crese
 ```
 
 modified to show all branches
-```
+
 ```
 git config --global alias.lga "log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --all"
 ```
-```
+
 
 ### search commit
 https://opensource.com/article/20/11/git-aliases
