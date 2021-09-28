@@ -5,6 +5,7 @@ https://rogerdudler.github.io/git-guide/ \
 http://think-like-a-git.net \
 https://github.com/UnseenWizzard/git_training \
 https://rachelcarmena.github.io/2018/12/12/how-to-teach-git.html \
+https://docs.gitlab.com/ee/topics/git/useful_git_commands.html \
 
 # Config
 
