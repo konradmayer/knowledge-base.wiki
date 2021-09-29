@@ -1,7 +1,8 @@
 ## python / conda / pip
 Python Data Science Handbook (Van der Plas): [https://jakevdp.github.io/PythonDataScienceHandbook/]()
 
-
+Geoscience:\
+https://earth-env-data-science.github.io/intro.html \
 
 ## statistics
 [https://moderndive.com/]()
