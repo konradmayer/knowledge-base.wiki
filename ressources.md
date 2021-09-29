@@ -40,6 +40,9 @@ R packages:\
 ## geodata
 [http://cfconventions.org/latest.html]()
 
+Projections:\
+https://github.com/SciTools/cartopy-tutorial/blob/master/tutorial/projections_crs_and_terms.ipynb \
+
 
 ## docker
 
