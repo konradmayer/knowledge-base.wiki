@@ -3,6 +3,7 @@ Python Data Science Handbook (Van der Plas): [https://jakevdp.github.io/PythonDa
 
 Geoscience:\
 https://earth-env-data-science.github.io/intro.html \
+https://geographicdata.science/book/intro.html \
 
 ## statistics
 [https://moderndive.com/]()
