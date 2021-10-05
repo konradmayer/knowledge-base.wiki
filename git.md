@@ -108,3 +108,10 @@ git checkout -b branchname somehash
 ```
 git merge --abort
 ```
+
+
+### gitk
+compare branches:
+```
+gitk master..featurebranch
+```
