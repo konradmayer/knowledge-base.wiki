@@ -3,7 +3,7 @@ Python Data Science Handbook (Van der Plas): [https://jakevdp.github.io/PythonDa
 
 Geoscience:\
 https://earth-env-data-science.github.io/intro.html \
-https://geographicdata.science/book/intro.html \
+https://geographicdata.science/book/intro.html 
 
 ## statistics
 [https://moderndive.com/]()
@@ -13,7 +13,7 @@ https://geographicdata.science/book/intro.html \
 General:\
 [https://adv-r.hadley.nz/]() \
 [https://r4ds.had.co.nz/]() \
-https://ecorepsci.github.io/reproducible-science/ \
+https://ecorepsci.github.io/reproducible-science/ 
 
 Geoscience:\
 [https://geocompr.robinlovelace.net/]()\
