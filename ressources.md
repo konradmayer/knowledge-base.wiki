@@ -11,8 +11,9 @@ https://geographicdata.science/book/intro.html \
 ## R
 
 General:\
-[https://adv-r.hadley.nz/]()
-[https://r4ds.had.co.nz/]()
+[https://adv-r.hadley.nz/]() \
+[https://r4ds.had.co.nz/]() \
+https://ecorepsci.github.io/reproducible-science/ \
 
 Geoscience:\
 [https://geocompr.robinlovelace.net/]()\
