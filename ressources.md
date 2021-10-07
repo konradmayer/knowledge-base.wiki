@@ -44,6 +44,7 @@ R packages:\
 
 Projections:\
 https://github.com/SciTools/cartopy-tutorial/blob/master/tutorial/projections_crs_and_terms.ipynb \
+https://observablehq.com/@floledermann/projection-playground \
 
 # gitlab
 https://docs.gitlab.com/ee/user/markdown.html \
