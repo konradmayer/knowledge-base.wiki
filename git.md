@@ -10,6 +10,9 @@ https://github.com/rstudio-conf-2020/what-they-forgot/blob/master/materials/git-
 https://rstudio-conf-2020.github.io/what-they-forgot/materials/git-and-github-early-usage.pdf \\\
 https://peerj.com/preprints/3159/ 
 
+Rebasing: \
+https://dev.to/maxwell_dev/the-git-rebase-introduction-i-wish-id-had
+
 
 # Config
 
