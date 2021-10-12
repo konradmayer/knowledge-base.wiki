@@ -115,3 +115,9 @@ compare branches:
 ```
 gitk master..featurebranch
 ```
+
+### prune
+https://stackoverflow.com/a/5751635
+```
+git fetch -p
+```
