@@ -27,6 +27,11 @@ git config --global diff.tool vscode
 git config --global difftool.vscode.cmd 'code --wait --diff $LOCAL $REMOTE'
 ```
 
+check ssh connection to gitlab: 
+```
+ssh -T git@vgitlab.zamg.ac.at
+```
+
 # Aliases
 
 ### better git log
