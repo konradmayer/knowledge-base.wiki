@@ -130,3 +130,9 @@ https://stackoverflow.com/a/5751635
 ```
 git fetch -p
 ```
+
+### compare uncommited changes with a commit/branch
+https://stackoverflow.com/a/31703666/10943838
+```
+git diff <commit-ish>:./ -- <path>
+```
