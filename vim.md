@@ -26,6 +26,11 @@ Type `yiw` to copy the current word. Move the cursor to a new location, then typ
 from https://unix.stackexchange.com/a/332145:
 instead of `ciw` this can also be applied to next search with `cgn` instead.
 
+## wrap line at textwidth (i.e. 80 characters by default)
+```
+gq + Enter
+```
+
 # VSCODE specific vim
 
 ## use search in explorer
