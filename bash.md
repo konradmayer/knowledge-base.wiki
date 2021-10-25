@@ -39,6 +39,8 @@ mirror (replace eDP-1 and DP-2 with the actual displays)
 xrandr --output eDP-1 --same-as DP-2
 ```
 
+# sysadmin
+
 ### find big files
 ```
 ncdu
