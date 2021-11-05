@@ -26,6 +26,15 @@ If you want to "background" already running tasks, then Ctrl+Z then run bg to pu
 
 # displays
 
+# archives: tar, zip etc
+### peek into tar without extraction
+https://askubuntu.com/a/392887
+```
+tar -tf filename.tar.gz
+```
+pipe to `tree` to see a tree view
+
+
 ### mirror screens from commandline
 
 https://askubuntu.com/a/462084
@@ -44,4 +53,16 @@ xrandr --output eDP-1 --same-as DP-2
 ### find big files
 ```
 ncdu
+```
+
+### clean up `/tmp`
+https://www.redhat.com/sysadmin/manage-linux-tmp-directory
+
+find files in `/tmp` of a user with age
+```
+find /tmp -type f \( ! -user kmayer \) -atime +2
+```
+add `-delete` to delete them
+```
+find /tmp -type f \( ! -user kmayer \) -atime +2 -delete
 ```
