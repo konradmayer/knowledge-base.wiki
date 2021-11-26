@@ -31,6 +31,9 @@ http://spatial-analyst.net/book/system/files/Hengl_2009_GEOSTATe2c1w.pdf \
 https://urbanspatial.github.io/PublicPolicyAnalytics/ \
 https://e-sensing.github.io/sitsbook/
 
+Forecasting:\
+https://otexts.com/fpp3/
+
 R Markdown:\
 [https://bookdown.org/yihui/rmarkdown-cookbook/]()
 
