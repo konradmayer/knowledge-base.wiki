@@ -63,7 +63,7 @@ https://arxiv.org/abs/1609.00037 \
 https://peerj.com/preprints/3210/ \
 https://github.com/ropensci/rrrpkg \
 https://emilyriederer.netlify.app/post/rmarkdown-driven-development/ \
-
+https://rstats.wtf/
 
 
 ## VS code
