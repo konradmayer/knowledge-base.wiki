@@ -44,6 +44,7 @@ R shiny / plotly: \
 R packages:\
 [https://r-pkgs.org/]()
 
+
 ## geodata
 [http://cfconventions.org/latest.html]()
 
@@ -51,10 +52,19 @@ Projections:\
 https://github.com/SciTools/cartopy-tutorial/blob/master/tutorial/projections_crs_and_terms.ipynb \
 https://observablehq.com/@floledermann/projection-playground \
 
-# gitlab
+## gitlab
 https://docs.gitlab.com/ee/user/markdown.html \
 
 ## docker
+
+
+## scientific computing / project organization
+https://arxiv.org/abs/1609.00037 \
+https://peerj.com/preprints/3210/ \
+https://github.com/ropensci/rrrpkg \
+https://emilyriederer.netlify.app/post/rmarkdown-driven-development/ \
+
+
 
 ## VS code
 
