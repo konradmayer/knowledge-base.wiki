@@ -64,7 +64,8 @@ https://peerj.com/preprints/3210/ \
 https://github.com/ropensci/rrrpkg \
 https://emilyriederer.netlify.app/post/rmarkdown-driven-development/ \
 https://rstats.wtf/
-https://peerj.com/preprints/3192.pdf
+https://peerj.com/preprints/3192.pdf \
+https://doi.org/10.1080/00031305.2017.1375989
 
 
 ## VS code
