@@ -56,3 +56,5 @@ https://pmassicotte.github.io/paletteer_gallery/
 https://emilhvitfeldt.github.io/r-color-palettes/discrete.html
 
 https://clauswilke.com/art/post/colors-color-spaces
+
+https://github.com/BlakeRMills/MetBrewer
