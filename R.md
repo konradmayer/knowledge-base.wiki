@@ -34,3 +34,25 @@ https://ropensci.org/blog/2019/12/08/precompute-vignettes/
 ```
 lapply(list.files("R", include.dirs=FALSE, full.names=TRUE, no..=TRUE), tools::showNonASCIIfile)
 ```
+
+# color
+
+https://cran.r-project.org/web/packages/ggsci/vignettes/ggsci.html
+
+https://github.com/karthik/wesanderson
+
+https://ewenme.github.io/ghibli/
+
+https://cran.rstudio.com/web/packages/oaColors/index.html
+
+https://github.com/jolars/qualpalr
+
+https://github.com/andrewheiss/colourlovers
+
+https://github.com/G-Thomson/Manu
+
+https://pmassicotte.github.io/paletteer_gallery/
+
+https://emilhvitfeldt.github.io/r-color-palettes/discrete.html
+
+https://clauswilke.com/art/post/colors-color-spaces
