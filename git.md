@@ -150,7 +150,7 @@ https://stackoverflow.com/a/31703666/10943838
 git diff <commit-ish>:./ -- <path>
 ```
 
-## subtrees
+### subtrees
 
 https://makingsoftware.wordpress.com/2013/02/16/using-git-subtrees-for-repository-separation/
 
