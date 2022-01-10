@@ -66,3 +66,9 @@ add `-delete` to delete them
 ```
 find /tmp -type f \( ! -user kmayer \) -atime +2 -delete
 ```
+
+### check if process is running
+```
+ps -p <PID>
+```
+if just header is printed, the process is dead, otherwise PID, TTY, TIME, CMD is returned
