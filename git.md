@@ -14,6 +14,10 @@ https://peerj.com/preprints/3159/
 Rebasing: \
 https://dev.to/maxwell_dev/the-git-rebase-introduction-i-wish-id-had
 
+Subtrees:
+https://makingsoftware.wordpress.com/2013/02/16/using-git-subtrees-for-repository-separation/ \
+https://www.oasys.net/fragments/git-subtree-split/ \
+https://git-memo.readthedocs.io/en/latest/subtree.html \
 
 # Config
 
@@ -152,8 +156,38 @@ git diff <commit-ish>:./ -- <path>
 
 ### subtrees
 
-https://makingsoftware.wordpress.com/2013/02/16/using-git-subtrees-for-repository-separation/
+Extract a subfolder from existing project and put it in a separate repo:
 
-https://www.oasys.net/fragments/git-subtree-split/
+```
+# in main project create branch with commits related to the files in subfolder
+git subtree split --prefix=path/to/subdirectory -b new-branch
+```
 
-https://git-memo.readthedocs.io/en/latest/subtree.html
+```
+# create new repo directory for the "extracted" code
+mkdir ~/new-dir/
+cd ~/newdir
+git init
+# pull the split branch to the new local repo
+git pull ~/path/to/main/project new-branch
+```
+
+```
+# push new local repo to new remote
+git remote add origin git@vgitlab.zamg.ac.at:/kmayer/new-remote.git
+git push -u origin master
+```
+
+```
+# delete branch and associated subdir in main project
+git branch -D new-branch
+git rm -r path/to/subdirectory/
+```
+
+```
+# add new repo in `~/newdir/` as subtree to main project
+# add subtree remote repo
+git remote add subtree-remote ssh://git@vgitlab.zamg.ac.at/kmayer/new-remote.git
+# pull remote to subtree (use `--squash` if commits from subtree should appear as a single commit in main projects history, omit to keep all commits)
+git subtree add --prefix=path/to/subdir --squash subtree-remote master
+```
