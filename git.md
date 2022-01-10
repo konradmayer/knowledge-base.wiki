@@ -149,3 +149,11 @@ https://stackoverflow.com/a/31703666/10943838
 ```
 git diff <commit-ish>:./ -- <path>
 ```
+
+## subtrees
+
+https://makingsoftware.wordpress.com/2013/02/16/using-git-subtrees-for-repository-separation/
+
+https://www.oasys.net/fragments/git-subtree-split/
+
+https://git-memo.readthedocs.io/en/latest/subtree.html
