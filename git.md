@@ -182,6 +182,7 @@ git push -u origin master
 # delete branch and associated subdir in main project
 git branch -D new-branch
 git rm -r path/to/subdirectory/
+# now commit changes
 ```
 
 ```
