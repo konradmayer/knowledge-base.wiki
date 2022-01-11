@@ -192,3 +192,8 @@ git remote add subtree-remote ssh://git@vgitlab.zamg.ac.at/kmayer/new-remote.git
 # pull remote to subtree (use `--squash` if commits from subtree should appear as a single commit in main projects history, omit to keep all commits)
 git subtree add --prefix=path/to/subdir --squash subtree-remote master
 ```
+
+Whenever the subproject remote changes, pull commits to subtree using
+```
+git subtree pull --prefix=path/to/subdir --squash subtree-remote master
+```
