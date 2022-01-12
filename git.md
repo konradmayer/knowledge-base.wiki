@@ -14,7 +14,7 @@ https://peerj.com/preprints/3159/
 Rebasing: \
 https://dev.to/maxwell_dev/the-git-rebase-introduction-i-wish-id-had
 
-Subtrees:
+Subtrees:\
 https://makingsoftware.wordpress.com/2013/02/16/using-git-subtrees-for-repository-separation/ \
 https://www.oasys.net/fragments/git-subtree-split/ \
 https://git-memo.readthedocs.io/en/latest/subtree.html \
@@ -165,7 +165,7 @@ git subtree split --prefix=path/to/subdirectory -b new-branch
 
 ```
 # create new repo directory for the "extracted" code
-mkdir ~/new-dir/
+mkdir ~/newdir/
 cd ~/newdir
 git init
 # pull the split branch to the new local repo
