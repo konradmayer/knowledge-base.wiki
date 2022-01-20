@@ -76,7 +76,8 @@ if just header is printed, the process is dead, otherwise PID, TTY, TIME, CMD is
 
 ## imagemagick
 
-### concatenate images
+### concatenate image
+specify grid with argument `tile` (e.g.  `-tile 4x5`)
 
 ```
 montage -mode concatenate file1.jpg file2.jpg output.jpg
