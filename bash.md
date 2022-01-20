@@ -72,3 +72,12 @@ find /tmp -type f \( ! -user kmayer \) -atime +2 -delete
 ps -p <PID>
 ```
 if just header is printed, the process is dead, otherwise PID, TTY, TIME, CMD is returned
+
+
+## imagemagick
+
+### concatenate images
+
+```
+montage -mode concatenate file1.jpg file2.jpg output.jpg
+```
