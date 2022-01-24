@@ -74,6 +74,14 @@ ps -p <PID>
 if just header is printed, the process is dead, otherwise PID, TTY, TIME, CMD is returned
 
 
+### convert softlinks to hardlinks
+https://superuser.com/a/560610
+
+go into dir and execute
+```
+find -type l -exec bash -c 'ln -f "$(readlink -m "$0")" "$0"' {} \;
+```
+
 ## imagemagick
 
 ### concatenate image
