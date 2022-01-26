@@ -197,3 +197,25 @@ Whenever the subproject remote changes, pull commits to subtree using
 ```
 git subtree pull --prefix=path/to/subdir --squash subtree-remote master
 ```
+
+### move last commits to new branch
+https://stackoverflow.com/a/1628584/10943838
+
+Stash uncommites changes or they will be lost!
+
+**move to an existing branch**
+
+```
+git checkout existingbranch
+git merge master
+git checkout master
+git reset --hard HEAD~3 # Go back 3 commits. You *will* lose uncommitted work.
+git checkout existingbranch
+```
+
+**move to new branch**
+```
+git branch newbranch      # Create a new branch, saving the desired commits
+git reset --hard HEAD~3   # Move master back by 3 commits (Make sure you know how many commits you need to go back)
+git checkout newbranch    # Go to the new branch that still has the desired commits
+```
