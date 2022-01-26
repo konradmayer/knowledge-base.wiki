@@ -17,9 +17,9 @@ disown -h
 ```
 If you want to "background" already running tasks, then Ctrl+Z then run bg to put your most recent suspended task to background, allowing it to continue running. disown will keep the process running after you log out. The -h flag prevents hangup.
 
-# displays
 
 # archives: tar, zip etc
+
 ### peek into tar without extraction
 https://askubuntu.com/a/392887
 ```
@@ -27,6 +27,8 @@ tar -tf filename.tar.gz
 ```
 pipe to `tree` to see a tree view
 
+
+# displays
 
 ### mirror screens from commandline
 
