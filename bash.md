@@ -1,10 +1,3 @@
-# network
-### List mountpoints
-with type in human readable
-
-```
-df  -aTh
-```
 # ssh
 ### How to keep processes running after ending ssh session?
 From https://askubuntu.com/a/222855
@@ -50,6 +43,13 @@ xrandr --output eDP-1 --same-as DP-2
 
 # sysadmin
 
+### List mountpoints
+with type in human readable
+
+```
+df  -aTh
+```
+
 ### find big files
 ```
 ncdu
@@ -81,6 +81,7 @@ go into dir and execute
 ```
 find -type l -exec bash -c 'ln -f "$(readlink -m "$0")" "$0"' {} \;
 ```
+# graphics / documents
 
 ## imagemagick
 
@@ -91,7 +92,7 @@ specify grid with argument `tile` (e.g.  `-tile 4x5`)
 montage -mode concatenate file1.jpg file2.jpg output.jpg
 ```
 
-## convenience
+# convenience
 
 ### directory shortcuts
 https://stackoverflow.com/a/39839346/10943838
