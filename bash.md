@@ -90,3 +90,14 @@ specify grid with argument `tile` (e.g.  `-tile 4x5`)
 ```
 montage -mode concatenate file1.jpg file2.jpg output.jpg
 ```
+
+## convenience
+
+### directory shortcuts
+https://stackoverflow.com/a/39839346/10943838
+
+added in `.bashrc`
+```
+shopt -s cdable_vars
+export myFold=$HOME/Files/Scripts/Main
+```
