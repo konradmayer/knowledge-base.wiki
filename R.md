@@ -34,6 +34,10 @@ https://ropensci.org/blog/2019/12/08/precompute-vignettes/
 ```
 lapply(list.files("R", include.dirs=FALSE, full.names=TRUE, no..=TRUE), tools::showNonASCIIfile)
 ```
+## date/time
+
+### strftime cheatcheet
+https://strftime.org/
 
 # color
 
