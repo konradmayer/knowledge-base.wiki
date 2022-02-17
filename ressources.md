@@ -26,7 +26,7 @@ https://andrewmaclachlan.github.io/CASA0005repo \
 https://zia207.github.io/geospatial-r-github.io/ \
 https://www.rspatial.org/ \
 https://pmarchand1.github.io/atelier_rgeo/rgeo_workshop.html \
-https://tmieno2.github.io/ \
+https://tmieno2.github.io/R-as-GIS-for-Economists/ \
 http://spatial-analyst.net/book/system/files/Hengl_2009_GEOSTATe2c1w.pdf \
 https://urbanspatial.github.io/PublicPolicyAnalytics/ \
 https://e-sensing.github.io/sitsbook/
