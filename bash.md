@@ -107,6 +107,7 @@ export myFold=$HOME/Files/Scripts/Main
 
 # misc
 
+### env var from file
 set env variables from key-value pairs within a file - from https://stackoverflow.com/a/20909045
 
 ```bash
