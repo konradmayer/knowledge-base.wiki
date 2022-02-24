@@ -104,3 +104,14 @@ added in `.bashrc`
 shopt -s cdable_vars
 export myFold=$HOME/Files/Scripts/Main
 ```
+
+# misc
+
+set env variables from key-value pairs within a file - from https://stackoverflow.com/a/20909045
+
+```bash
+# basic version
+export $(cat .env | xargs)
+# also ignore comments and handle values with spaces
+export $(grep -v '^#' .env | xargs -d '\n')
+```
