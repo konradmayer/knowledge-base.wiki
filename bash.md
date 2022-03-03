@@ -69,6 +69,12 @@ add `-delete` to delete them
 find /tmp -type f \( ! -user kmayer \) -atime +2 -delete
 ```
 
+### last user login
+```
+lastlog
+lastlog -t 365 # user mit login innerhalb der letzten 365 Tage
+```
+
 ### check if process is running
 ```
 ps -p <PID>
