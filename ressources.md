@@ -1,10 +1,11 @@
 ## python / conda / pip
 Python Data Science Handbook (Van der Plas): [https://jakevdp.github.io/PythonDataScienceHandbook/]()
-https://geocompr.github.io/py/
+
 
 Geoscience:\
 https://earth-env-data-science.github.io/intro.html \
-https://geographicdata.science/book/intro.html 
+https://geographicdata.science/book/intro.html \
+https://geocompr.github.io/py/
 
 ## statistics
 [https://moderndive.com/]()
