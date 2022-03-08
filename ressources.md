@@ -38,7 +38,8 @@ Forecasting:\
 https://otexts.com/fpp3/
 
 R Markdown:\
-[https://bookdown.org/yihui/rmarkdown-cookbook/]()
+[https://bookdown.org/yihui/rmarkdown-cookbook/]() \
+https://xaringan.gallery/examples/typed/
 
 R shiny / plotly: \
 [https://plotly-r.com/]() \
