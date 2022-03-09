@@ -9,7 +9,8 @@ https://geocompr.github.io/py/
 https://github.com/duncanwp/python_for_climate_scientists
 
 ## statistics
-[https://moderndive.com/]()
+[https://moderndive.com/]() \
+https://www.jwilber.me/permutationtest/
 
 ## R
 
