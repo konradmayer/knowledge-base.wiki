@@ -10,7 +10,7 @@ https://github.com/duncanwp/python_for_climate_scientists
 
 ## statistics
 [https://moderndive.com/]() \
-https://www.jwilber.me/permutationtest/  \ 
+https://www.jwilber.me/permutationtest/ \
 https://mlu-explain.github.io/random-forest/ \
 https://mlu-explain.github.io/bias-variance/ \
 
