@@ -36,6 +36,9 @@ check ssh connection to gitlab:
 ssh -T git@vgitlab.zamg.ac.at
 ```
 
+### draw example git graphs
+https://codepen.io/nicoespeon/pen/arqPWb?editors=1010
+
 # Aliases
 
 ### better git log
