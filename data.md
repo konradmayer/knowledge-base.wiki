@@ -19,4 +19,4 @@ https://blog.vito.be/remotesensing/release-of-the-10-m-worldcover-map
 
 ## snow
 
-globsnow v3.0 https://www.globsnow.info/swe/archive_v3.0/
+globsnow v3.0 (1979-2018) https://www.globsnow.info/swe/archive_v3.0/
