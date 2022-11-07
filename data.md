@@ -16,3 +16,7 @@ http://www.gloh2o.org/mswep/
 
 https://blog.vito.be/remotesensing/worldcover2021 \
 https://blog.vito.be/remotesensing/release-of-the-10-m-worldcover-map
+
+## snow
+
+globsnow v3.0 https://www.globsnow.info/swe/archive_v3.0/
