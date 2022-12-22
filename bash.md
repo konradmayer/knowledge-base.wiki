@@ -8,6 +8,12 @@ nohup long-running-command &
 ```
 logs stdout to nohup.log
 
+To redirect output to a specific file use:
+
+```
+nohup long-running-command > logfile.out 2>&1 &
+```
+
 Option 2 - To detach an already running process:
 
 ```
@@ -81,6 +87,12 @@ ps -p <PID>
 ```
 if just header is printed, the process is dead, otherwise PID, TTY, TIME, CMD is returned
 
+### remove files of size 0
+https://stackoverflow.com/a/5475933
+
+```
+find . -size 0 -print -delete
+```
 
 ### convert softlinks to hardlinks
 https://superuser.com/a/560610
