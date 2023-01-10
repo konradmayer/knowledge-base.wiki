@@ -42,7 +42,8 @@ https://tmieno2.github.io/R-as-GIS-for-Economists/ \
 http://spatial-analyst.net/book/system/files/Hengl_2009_GEOSTATe2c1w.pdf \
 https://urbanspatial.github.io/PublicPolicyAnalytics/ \
 https://e-sensing.github.io/sitsbook/ \
-https://vt-hydroinformatics.github.io/
+https://vt-hydroinformatics.github.io/ \
+https://dickbrus.github.io/SpatialSamplingwithR/
 
 Forecasting:\
 https://otexts.com/fpp3/
