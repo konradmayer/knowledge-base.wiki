@@ -92,3 +92,5 @@ https://www.barbarianmeetscoding.com/boost-your-coding-fu-with-vscode-and-vim/
 https://www.biostat.wisc.edu/~kbroman/presentations/graphs2017.pdf
 
 ## misc
+
+https://abseil.io/resources/swe-book
