@@ -1,12 +1,13 @@
 ## python / conda / pip
 Python Data Science Handbook (Van der Plas): [https://jakevdp.github.io/PythonDataScienceHandbook/]()
 
-
 Geoscience:\
 https://earth-env-data-science.github.io/intro.html \
 https://geographicdata.science/book/intro.html \
 https://geocompr.github.io/py/
 https://github.com/duncanwp/python_for_climate_scientists
+
+
 
 ## statistics
 [https://moderndive.com/]() \
@@ -94,3 +95,7 @@ https://www.biostat.wisc.edu/~kbroman/presentations/graphs2017.pdf
 ## misc
 
 https://abseil.io/resources/swe-book
+
+## remote sensing
+
+https://github.com/awesome-spectral-indices/awesome-spectral-indices?s=03 \
