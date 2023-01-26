@@ -15,7 +15,8 @@ http://www.gloh2o.org/mswep/
 ## land cover
 
 https://blog.vito.be/remotesensing/worldcover2021 \
-https://blog.vito.be/remotesensing/release-of-the-10-m-worldcover-map
+https://blog.vito.be/remotesensing/release-of-the-10-m-worldcover-map \
+https://stac.ecodatacube.eu/lcv_landcover.hcl_lucas.corine.eml/collection.json
 
 ## snow
 
