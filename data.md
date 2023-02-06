@@ -18,6 +18,8 @@ https://blog.vito.be/remotesensing/worldcover2021 \
 https://blog.vito.be/remotesensing/release-of-the-10-m-worldcover-map \
 https://stac.ecodatacube.eu/lcv_landcover.hcl_lucas.corine.eml/collection.json
 
+Mountain definition: https://doi.org/10.1038/s41597-022-01256-y
+
 ## snow
 
 globsnow v3.0 (1979-2018) https://www.globsnow.info/swe/archive_v3.0/
