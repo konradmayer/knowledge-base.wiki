@@ -26,7 +26,8 @@ https://mlu-explain.github.io/bias-variance/ \
 General:\
 [https://adv-r.hadley.nz/]() \
 [https://r4ds.had.co.nz/]() \
-https://ecorepsci.github.io/reproducible-science/ 
+https://ecorepsci.github.io/reproducible-science/ \
+https://www.good-practices.etiennebacher.com/
 
 Geoscience:\
 [https://geocompr.robinlovelace.net/]()\
