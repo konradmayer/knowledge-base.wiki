@@ -1,4 +1,6 @@
-## windows paths
+## windows quirks 
+
+### paths
 
 https://stackoverflow.com/a/63078969
 from R 4.0.0 Windows paths can be supplied as raw string constants:
@@ -6,6 +8,12 @@ from R 4.0.0 Windows paths can be supplied as raw string constants:
 r"(E:\RStuff\test.r)"
 # [1] "E:\\RStuff\\test.r"
 ```
+
+### `.Renviron` and `.Rprofile` ignored when staring R.exe or Rscript.exe
+
+https://stackoverflow.com/a/61809909
+
+use `R.exe --cd-to-userdocs`
 
 ## unicode characters
 extended, but based on https://www.casualinferences.com/posts/adding-special-characters-ggplot-labels/
