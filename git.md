@@ -227,11 +227,11 @@ git checkout newbranch    # Go to the new branch that still has the desired comm
 
 ### archive a branch
 
-by tagging and removing it: https://stackoverflow.com/a/1309934
+by tagging and removing it: https://stackoverflow.com/a/1309934 (resp https://stackoverflow.com/a/42232899)
 
 ```
 git tag archive/<branchname> <branchname>
-git branch -d <branchname>
+git branch -D <branchname>
 ```
 
 restore it later:
