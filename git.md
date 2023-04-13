@@ -223,3 +223,19 @@ git branch newbranch      # Create a new branch, saving the desired commits
 git reset --hard HEAD~3   # Move master back by 3 commits (Make sure you know how many commits you need to go back)
 git checkout newbranch    # Go to the new branch that still has the desired commits
 ```
+
+
+### archive a branch
+
+by tagging and removing it: https://stackoverflow.com/a/1309934
+
+```
+git tag archive/<branchname> <branchname>
+git branch -d <branchname>
+```
+
+restore it later:
+
+```
+git checkout -b <branchname> archive/<branchname>
+``` 
