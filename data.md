@@ -26,3 +26,7 @@ globsnow v3.0 (1979-2018) https://www.globsnow.info/swe/archive_v3.0/
 
 ## catchments
 large-sample hydrology: https://doi.org/10.1038/s41597-023-01975-w, https://zenodo.org/record/7387919#.Y-tOSnbMKUk \
+
+## misc
+
+opern geospatial data catalog: https://github.com/opengeos/geospatial-data-catalogs \
