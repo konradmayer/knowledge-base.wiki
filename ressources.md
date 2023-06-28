@@ -20,6 +20,8 @@ https://mlu-explain.github.io/bias-variance/ \
 
 https://mml-book.github.io/ \
 
+https://stanford.edu/~shervine/teaching/ \
+
 [https://k-means-explorable.vercel.app//](https://k-means-explorable.vercel.app/)
 
 ## R
