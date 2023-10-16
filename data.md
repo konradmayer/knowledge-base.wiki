@@ -4,6 +4,8 @@ https://github.com/jhollist/elevatr
 ## soil
 https://github.com/bluegreen-labs/hwsdr
 
+https://docs.google.com/spreadsheets/d/1KeZb_wkMYNgoPhmbcNjTcO_rzRAsADiKmtbDorLGShg/edit#gid=0
+
 ## albedo
 
 http://www.globalbedo.org/
