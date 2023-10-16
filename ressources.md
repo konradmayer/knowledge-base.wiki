@@ -65,6 +65,8 @@ R shiny / plotly: \
 R packages:\
 [https://r-pkgs.org/]()
 
+## julia
+https://juliaearth.github.io/geospatial-data-science-with-julia/
 
 ## geodata
 [http://cfconventions.org/latest.html]()
