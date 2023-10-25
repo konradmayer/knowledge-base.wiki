@@ -49,7 +49,8 @@ https://urbanspatial.github.io/PublicPolicyAnalytics/ \
 https://e-sensing.github.io/sitsbook/ \
 https://vt-hydroinformatics.github.io/ \
 https://dickbrus.github.io/SpatialSamplingwithR/ \
-https://r-spatial.org/book/
+https://r-spatial.org/book/ \
+https://jakubnowosad.com/iiasa2023/
 
 Forecasting:\
 https://otexts.com/fpp3/
