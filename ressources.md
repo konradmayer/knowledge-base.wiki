@@ -50,7 +50,9 @@ https://e-sensing.github.io/sitsbook/ \
 https://vt-hydroinformatics.github.io/ \
 https://dickbrus.github.io/SpatialSamplingwithR/ \
 https://r-spatial.org/book/ \
-https://jakubnowosad.com/iiasa2023/
+https://jakubnowosad.com/iiasa2023/ \
+https://www.paulamoraga.com/book-spatial/ \
+https://cengel.github.io/R-spatial/
 
 Forecasting:\
 https://otexts.com/fpp3/
