@@ -32,3 +32,5 @@ large-sample hydrology: https://doi.org/10.1038/s41597-023-01975-w, https://zeno
 ## misc
 
 opern geospatial data catalog: https://github.com/opengeos/geospatial-data-catalogs \
+
+https://openlandmap.github.io/book/012-compendium.html
