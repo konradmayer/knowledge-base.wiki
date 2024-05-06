@@ -1,0 +1,1 @@
+https://bartk.gitlab.io/starsTileServer/
