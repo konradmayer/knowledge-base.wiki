@@ -120,3 +120,7 @@ https://howdns.works/
 ## sysadm
 
 hands on challenges: https://sadservers.com/
+
+## bash
+
+https://cmdchallenge.com/
