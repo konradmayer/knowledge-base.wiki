@@ -109,3 +109,10 @@ https://abseil.io/resources/swe-book
 ## remote sensing
 
 https://github.com/awesome-spectral-indices/awesome-spectral-indices?s=03 \
+
+
+
+## web
+
+https://howhttps.works/ \
+https://howdns.works/
