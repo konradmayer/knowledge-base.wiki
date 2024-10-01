@@ -116,3 +116,7 @@ https://github.com/awesome-spectral-indices/awesome-spectral-indices?s=03 \
 
 https://howhttps.works/ \
 https://howdns.works/
+
+## sysadm
+
+hands on challenges: https://sadservers.com/
