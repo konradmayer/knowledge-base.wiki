@@ -1,5 +1,6 @@
 # Network
 
 ## ip ranges
-CIDR notation: https://cidr.xyz/ \
+CIDR notation: https://cidr.xyz/ 
+
 
